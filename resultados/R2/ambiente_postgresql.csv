@@ -1,0 +1,145 @@
+cenario,chave,valor
+BASELINE,default_statistics_target,100
+BASELINE,effective_cache_size,524288 8kB
+BASELINE,effective_io_concurrency,1
+BASELINE,enable_bitmapscan,on
+BASELINE,enable_indexonlyscan,on
+BASELINE,enable_indexscan,on
+BASELINE,enable_seqscan,on
+BASELINE,jit,on
+BASELINE,jit_above_cost,100000
+BASELINE,max_parallel_workers_per_gather,2
+BASELINE,random_page_cost,4
+BASELINE,seq_page_cost,1
+BASELINE,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+BASELINE,shared_buffers,16384 8kB
+BASELINE,tamanho_banco,23 MB
+BASELINE,track_io_timing,off
+BASELINE,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+BASELINE,work_mem,4096 kB
+BASELINE_CONTROLE,default_statistics_target,100
+BASELINE_CONTROLE,effective_cache_size,524288 8kB
+BASELINE_CONTROLE,effective_io_concurrency,1
+BASELINE_CONTROLE,enable_bitmapscan,on
+BASELINE_CONTROLE,enable_indexonlyscan,on
+BASELINE_CONTROLE,enable_indexscan,on
+BASELINE_CONTROLE,enable_seqscan,on
+BASELINE_CONTROLE,jit,on
+BASELINE_CONTROLE,jit_above_cost,100000
+BASELINE_CONTROLE,max_parallel_workers_per_gather,2
+BASELINE_CONTROLE,random_page_cost,4
+BASELINE_CONTROLE,seq_page_cost,1
+BASELINE_CONTROLE,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+BASELINE_CONTROLE,shared_buffers,16384 8kB
+BASELINE_CONTROLE,tamanho_banco,28 MB
+BASELINE_CONTROLE,track_io_timing,off
+BASELINE_CONTROLE,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+BASELINE_CONTROLE,work_mem,4096 kB
+G1,default_statistics_target,100
+G1,effective_cache_size,524288 8kB
+G1,effective_io_concurrency,1
+G1,enable_bitmapscan,on
+G1,enable_indexonlyscan,on
+G1,enable_indexscan,on
+G1,enable_seqscan,on
+G1,jit,on
+G1,jit_above_cost,100000
+G1,max_parallel_workers_per_gather,2
+G1,random_page_cost,4
+G1,seq_page_cost,1
+G1,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+G1,shared_buffers,16384 8kB
+G1,tamanho_banco,25 MB
+G1,track_io_timing,off
+G1,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+G1,work_mem,4096 kB
+G2,default_statistics_target,100
+G2,effective_cache_size,524288 8kB
+G2,effective_io_concurrency,1
+G2,enable_bitmapscan,on
+G2,enable_indexonlyscan,on
+G2,enable_indexscan,on
+G2,enable_seqscan,on
+G2,jit,on
+G2,jit_above_cost,100000
+G2,max_parallel_workers_per_gather,2
+G2,random_page_cost,4
+G2,seq_page_cost,1
+G2,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+G2,shared_buffers,16384 8kB
+G2,tamanho_banco,28 MB
+G2,track_io_timing,off
+G2,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+G2,work_mem,4096 kB
+G3,default_statistics_target,100
+G3,effective_cache_size,524288 8kB
+G3,effective_io_concurrency,1
+G3,enable_bitmapscan,on
+G3,enable_indexonlyscan,on
+G3,enable_indexscan,on
+G3,enable_seqscan,on
+G3,jit,on
+G3,jit_above_cost,100000
+G3,max_parallel_workers_per_gather,2
+G3,random_page_cost,4
+G3,seq_page_cost,1
+G3,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+G3,shared_buffers,16384 8kB
+G3,tamanho_banco,33 MB
+G3,track_io_timing,off
+G3,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+G3,work_mem,4096 kB
+P1,default_statistics_target,100
+P1,effective_cache_size,524288 8kB
+P1,effective_io_concurrency,1
+P1,enable_bitmapscan,on
+P1,enable_indexonlyscan,on
+P1,enable_indexscan,on
+P1,enable_seqscan,on
+P1,jit,on
+P1,jit_above_cost,100000
+P1,max_parallel_workers_per_gather,2
+P1,random_page_cost,4
+P1,seq_page_cost,1
+P1,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+P1,shared_buffers,16384 8kB
+P1,tamanho_banco,24 MB
+P1,track_io_timing,off
+P1,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+P1,work_mem,4096 kB
+P2,default_statistics_target,100
+P2,effective_cache_size,524288 8kB
+P2,effective_io_concurrency,1
+P2,enable_bitmapscan,on
+P2,enable_indexonlyscan,on
+P2,enable_indexscan,on
+P2,enable_seqscan,on
+P2,jit,on
+P2,jit_above_cost,100000
+P2,max_parallel_workers_per_gather,2
+P2,random_page_cost,4
+P2,seq_page_cost,1
+P2,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+P2,shared_buffers,16384 8kB
+P2,tamanho_banco,24 MB
+P2,track_io_timing,off
+P2,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+P2,work_mem,4096 kB
+P3,default_statistics_target,100
+P3,effective_cache_size,524288 8kB
+P3,effective_io_concurrency,1
+P3,enable_bitmapscan,on
+P3,enable_indexonlyscan,on
+P3,enable_indexscan,on
+P3,enable_seqscan,on
+P3,jit,on
+P3,jit_above_cost,100000
+P3,max_parallel_workers_per_gather,2
+P3,random_page_cost,4
+P3,seq_page_cost,1
+P3,server_version,16.16 (Debian 16.16-1.pgdg13+1)
+P3,shared_buffers,16384 8kB
+P3,tamanho_banco,25 MB
+P3,track_io_timing,off
+P3,version,"PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit"
+P3,work_mem,4096 kB

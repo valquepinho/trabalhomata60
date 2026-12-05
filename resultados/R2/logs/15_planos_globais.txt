@@ -1,0 +1,79 @@
+-- arquivo: entrega/experimentos/05_planos_globais_complementar.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:22:55Z
+NOTICE:  G1 Q03 concluída
+NOTICE:  G1 Q05 concluída
+NOTICE:  G1 Q06 concluída
+NOTICE:  G1 Q09 concluída
+NOTICE:  G1 Q11 concluída
+NOTICE:  G1 Q17 concluída
+NOTICE:  G1 Q21 concluída
+NOTICE:  G1 Q23 concluída
+NOTICE:  G1 Q25 concluída
+NOTICE:  G1 Q27 concluída
+NOTICE:  G1 Q31 concluída
+NOTICE:  G1 Q33 concluída
+NOTICE:  G1 Q35 concluída
+NOTICE:  G1 Q38 concluída
+NOTICE:  G1 Q39 concluída
+NOTICE:  G1 Q40 concluída
+NOTICE:  G1 Q46 concluída
+NOTICE:  G1 Q48 concluída
+NOTICE:  G1 Q49 concluída
+NOTICE:  G1 Q50 concluída
+NOTICE:  G2 Q03 concluída
+ indices_experimentais_antes 
+-----------------------------
+                           0
+
+NOTICE:  G2 Q05 concluída
+NOTICE:  G2 Q06 concluída
+NOTICE:  G2 Q09 concluída
+NOTICE:  G2 Q11 concluída
+NOTICE:  G2 Q17 concluída
+NOTICE:  G2 Q21 concluída
+NOTICE:  G2 Q23 concluída
+NOTICE:  G2 Q25 concluída
+NOTICE:  G2 Q27 concluída
+NOTICE:  G2 Q31 concluída
+NOTICE:  G2 Q33 concluída
+NOTICE:  G2 Q35 concluída
+NOTICE:  G2 Q38 concluída
+NOTICE:  G2 Q39 concluída
+NOTICE:  G2 Q40 concluída
+NOTICE:  G2 Q46 concluída
+NOTICE:  G2 Q48 concluída
+NOTICE:  G2 Q49 concluída
+NOTICE:  G2 Q50 concluída
+CALL
+NOTICE:  G3 Q03 concluída
+NOTICE:  G3 Q05 concluída
+NOTICE:  G3 Q06 concluída
+NOTICE:  G3 Q09 concluída
+NOTICE:  G3 Q11 concluída
+NOTICE:  G3 Q17 concluída
+NOTICE:  G3 Q21 concluída
+NOTICE:  G3 Q23 concluída
+NOTICE:  G3 Q25 concluída
+NOTICE:  G3 Q27 concluída
+NOTICE:  G3 Q31 concluída
+NOTICE:  G3 Q33 concluída
+NOTICE:  G3 Q35 concluída
+NOTICE:  G3 Q38 concluída
+NOTICE:  G3 Q39 concluída
+NOTICE:  G3 Q40 concluída
+NOTICE:  G3 Q46 concluída
+NOTICE:  G3 Q48 concluída
+NOTICE:  G3 Q49 concluída
+NOTICE:  G3 Q50 concluída
+CALL
+CALL
+ cenario | medicoes_validas 
+---------+------------------
+ G1      |              400
+ G2      |              400
+ G3      |              400
+
+ indices_experimentais_depois 
+------------------------------
+                            0
+
+-- fim: 2026-12-05T02:23:13Z

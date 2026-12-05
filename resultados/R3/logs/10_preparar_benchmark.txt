@@ -1,0 +1,61 @@
+-- arquivo: entrega/experimentos/00_preparar_benchmark.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:24:20Z
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+CREATE FUNCTION
+CREATE VIEW
+CREATE PROCEDURE
+CREATE PROCEDURE
+CREATE PROCEDURE
+CREATE PROCEDURE
+CREATE VIEW
+NOTICE:  view "vw_speedup_plano" does not exist, skipping
+NOTICE:  view "vw_melhor_plano" does not exist, skipping
+CREATE VIEW
+DROP VIEW
+CREATE VIEW
+CREATE VIEW
+DROP VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+DELETE 0
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+DELETE 0
+INSERT 0 216
+ consultas | indices_planos_por_consulta | indices_planos_globais | indices_experimentais_existentes 
+-----------+-----------------------------+------------------------+----------------------------------
+        20 |                         121 |                     95 |                                0
+
+-- fim: 2026-12-05T02:24:21Z

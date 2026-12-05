@@ -1,0 +1,25 @@
+-- arquivo: entrega/banco/04_testes_integridade.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:21:44Z
+NOTICE:  schema "pg_temp" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+CREATE FUNCTION
+INSERT 0 14
+UPDATE 14
+ teste |                           regra                            | esperado  |  obtido   | ok |                                           detalhe                                            
+-------+------------------------------------------------------------+-----------+-----------+----+----------------------------------------------------------------------------------------------
+ T01   | RN1 (gatilho)                                              | rejeitada | rejeitada | t  | RN1 violada: revisor 2 não pertence ao comitê da trilha da submissão 1
+ T02   | RN1 (gatilho, UPDATE)                                      | rejeitada | rejeitada | t  | RN1 violada: revisor 2 não pertence ao comitê da trilha da submissão 1
+ T03   | RN1 (atribuição válida)                                    | aceita    | aceita    | t  | operação aceita (e desfeita)
+ T04   | RN2 (gatilho)                                              | rejeitada | rejeitada | t  | RN2 violada: tópico 2 não pertence à trilha da submissão 1
+ T05   | RN2 (tópico válido)                                        | aceita    | aceita    | t  | operação aceita (e desfeita)
+ T06   | RN1/RN2 (troca de trilha da submissão)                     | rejeitada | rejeitada | t  | RN1/RN2: tbl_submissao não pode mudar de trilha enquanto houver registros dependentes
+ T07   | RN1 (troca de trilha do revisor)                           | rejeitada | rejeitada | t  | RN1/RN2: tbl_comite não pode mudar de trilha enquanto houver registros dependentes
+ T08   | RN2 (troca de trilha do tópico)                            | rejeitada | rejeitada | t  | RN1/RN2: tbl_topico não pode mudar de trilha enquanto houver registros dependentes
+ T09   | [N2] FK composta vínculo x autor                           | rejeitada | rejeitada | t  | insert or update on table "tbl_escreve" violates foreign key constraint "fk_escreve_vinculo"
+ T10   | [N3] um único autor responsável                            | rejeitada | rejeitada | t  | duplicate key value violates unique constraint "uq_escreve_responsavel"
+ T11   | [N1] uma edição por evento e ano                           | rejeitada | rejeitada | t  | duplicate key value violates unique constraint "uq_edicao_evento_ano"
+ T12   | [M3] prazos em ordem cronológica                           | rejeitada | rejeitada | t  | new row for relation "tbl_trilha" violates check constraint "ck_trilha_prazos"
+ T13   | nota fora do domínio 1..10                                 | rejeitada | rejeitada | t  | new row for relation "tbl_revisao" violates check constraint "ck_revisao_nota"
+ T14   | RN3 (regra de aplicação: aceita, detectada pela validação) | aceita    | aceita    | t  | operação aceita (e desfeita)
+
+-- fim: 2026-12-05T02:21:44Z

@@ -1,0 +1,4 @@
+ relname | autovacuum_count | autoanalyze_count | last_autovacuum | last_autoanalyze 
+---------+------------------+-------------------+-----------------+------------------
+(0 rows)
+

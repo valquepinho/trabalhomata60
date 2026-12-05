@@ -1,0 +1,3 @@
+-- arquivo: entrega/banco/02b_vacuum_analyze.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:21:48Z
+VACUUM
+-- fim: 2026-12-05T02:21:50Z

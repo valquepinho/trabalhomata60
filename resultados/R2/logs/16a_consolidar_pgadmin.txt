@@ -1,0 +1,141 @@
+-- arquivo: entrega/experimentos/06_consolidar_resultados.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:23:54Z
+CREATE VIEW
+CREATE VIEW
+DROP VIEW
+CREATE VIEW
+CREATE VIEW
+DROP VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+      cenario      | medicoes_validas | aquecimentos | consultas 
+-------------------+------------------+--------------+-----------
+ BASELINE          |              400 |           20 |        20
+ BASELINE_CONTROLE |              400 |           20 |        20
+ G1                |              400 |           20 |        20
+ G2                |              400 |           20 |        20
+ G3                |              400 |           20 |        20
+ P1                |              400 |           20 |        20
+ P2                |              400 |           20 |        20
+ P3                |              400 |           20 |        20
+
+ consulta |   categoria   | baseline_media | baseline_dp | p1_media | p1_dp | p2_media | p2_dp | p3_media | p3_dp 
+----------+---------------+----------------+-------------+----------+-------+----------+-------+----------+-------
+ Q03      | Intermediária |          4.762 |       0.923 |    5.436 | 1.529 |    5.245 | 1.314 |    5.291 | 1.465
+ Q05      | Intermediária |          4.293 |       0.378 |    5.638 | 1.506 |    4.031 | 0.293 |    4.673 | 0.870
+ Q06      | Intermediária |          2.319 |       0.519 |    2.395 | 0.853 |    1.923 | 0.493 |    2.667 | 0.705
+ Q09      | Intermediária |          5.182 |       0.641 |    6.326 | 1.548 |    6.539 | 1.334 |    5.440 | 1.206
+ Q11      | Intermediária |          0.967 |       0.046 |    0.711 | 0.051 |    0.722 | 0.046 |    1.020 | 0.107
+ Q17      | Intermediária |          1.935 |       0.700 |    1.592 | 0.210 |    1.688 | 0.412 |    1.693 | 0.101
+ Q21      | Intermediária |          0.881 |       0.151 |    0.714 | 0.121 |    0.495 | 0.054 |    0.850 | 0.096
+ Q23      | Intermediária |          0.827 |       0.087 |    0.615 | 0.053 |    0.721 | 0.215 |    0.598 | 0.078
+ Q25      | Intermediária |          2.181 |       0.613 |    1.211 | 0.197 |    1.049 | 0.084 |    0.974 | 0.043
+ Q27      | Intermediária |          2.514 |       0.876 |    3.045 | 0.795 |    0.762 | 0.125 |    3.156 | 1.077
+ Q31      | Avançada      |          6.277 |       1.199 |    6.200 | 1.326 |    7.329 | 2.680 |    5.747 | 1.353
+ Q33      | Avançada      |          2.396 |       0.157 |    3.012 | 0.547 |    2.641 | 0.559 |    2.382 | 0.169
+ Q35      | Avançada      |          3.873 |       0.720 |    4.412 | 1.524 |    3.717 | 0.650 |    3.759 | 0.858
+ Q38      | Avançada      |          5.359 |       0.801 |    5.537 | 1.161 |    5.341 | 0.922 |    3.947 | 0.272
+ Q39      | Avançada      |          0.929 |       0.065 |    0.954 | 0.474 |    0.776 | 0.163 |    0.462 | 0.060
+ Q40      | Avançada      |       1500.866 |      58.227 |   37.790 | 6.375 |   27.587 | 5.971 |   25.743 | 4.679
+ Q46      | Avançada      |         90.928 |      12.524 |   16.280 | 2.449 |   12.640 | 1.705 |   15.353 | 3.924
+ Q48      | Avançada      |          9.942 |       2.118 |   10.092 | 1.397 |   10.174 | 1.281 |   10.889 | 1.555
+ Q49      | Avançada      |          5.899 |       0.929 |    7.703 | 2.205 |    7.014 | 2.207 |    6.559 | 2.379
+ Q50      | Avançada      |          6.698 |       1.566 |    6.301 | 0.926 |    7.121 | 1.573 |    6.051 | 0.741
+
+ consulta | plano | speedup | ic95_inf | ic95_sup | t_welch |      classificacao      | mesmo_resultado 
+----------+-------+---------+----------+----------+---------+-------------------------+-----------------
+ Q03      | P1    |   0.876 |    0.747 |    1.028 |   -1.69 | sem diferença detectada | t
+ Q03      | P2    |   0.908 |    0.783 |    1.053 |   -1.34 | sem diferença detectada | t
+ Q03      | P3    |   0.900 |    0.768 |    1.054 |   -1.37 | sem diferença detectada | t
+ Q05      | P1    |   0.761 |    0.668 |    0.868 |   -3.88 | perda (exploratório)    | t
+ Q05      | P2    |   1.065 |    1.009 |    1.123 |    2.45 | ganho (exploratório)    | t
+ Q05      | P3    |   0.919 |    0.834 |    1.012 |   -1.79 | sem diferença detectada | t
+ Q06      | P1    |   0.968 |    0.795 |    1.179 |   -0.34 | sem diferença detectada | t
+ Q06      | P2    |   1.206 |    1.028 |    1.414 |    2.47 | ganho (exploratório)    | t
+ Q06      | P3    |   0.869 |    0.739 |    1.022 |   -1.78 | sem diferença detectada | t
+ Q09      | P1    |   0.819 |    0.720 |    0.931 |   -3.05 | perda (exploratório)    | t
+ Q09      | P2    |   0.792 |    0.709 |    0.886 |   -4.10 | perda (exploratório)    | t
+ Q09      | P3    |   0.952 |    0.846 |    1.073 |   -0.85 | sem diferença detectada | t
+ Q11      | P1    |   1.359 |    1.305 |    1.416 |   16.58 | ganho (exploratório)    | t
+ Q11      | P2    |   1.340 |    1.291 |    1.390 |   16.94 | ganho (exploratório)    | t
+ Q11      | P3    |   0.948 |    0.898 |    1.000 |   -2.06 | sem diferença detectada | t
+ Q17      | P1    |   1.216 |    1.015 |    1.456 |    2.10 | ganho (exploratório)    | t
+ Q17      | P2    |   1.146 |    0.934 |    1.406 |    1.36 | sem diferença detectada | t
+ Q17      | P3    |   1.143 |    0.963 |    1.357 |    1.53 | sem diferença detectada | t
+ Q21      | P1    |   1.235 |    1.103 |    1.382 |    3.88 | ganho (exploratório)    | t
+ Q21      | P2    |   1.779 |    1.618 |    1.956 |   10.79 | ganho (exploratório)    | t
+ Q21      | P3    |   1.037 |    0.942 |    1.141 |    0.78 | sem diferença detectada | t
+ Q23      | P1    |   1.346 |    1.263 |    1.435 |    9.31 | ganho (exploratório)    | t
+ Q23      | P2    |   1.148 |    0.990 |    1.331 |    2.06 | sem diferença detectada | t
+ Q23      | P3    |   1.384 |    1.280 |    1.497 |    8.79 | ganho (exploratório)    | t
+ Q25      | P1    |   1.800 |    1.546 |    2.096 |    6.73 | ganho (exploratório)    | t
+ Q25      | P2    |   2.078 |    1.812 |    2.383 |    8.17 | ganho (exploratório)    | t
+ Q25      | P3    |   2.239 |    1.960 |    2.558 |    8.78 | ganho (exploratório)    | t
+ Q27      | P1    |   0.826 |    0.673 |    1.012 |   -2.01 | sem diferença detectada | t
+ Q27      | P2    |   3.300 |    2.755 |    3.952 |    8.86 | ganho (exploratório)    | t
+ Q27      | P3    |   0.797 |    0.634 |    1.001 |   -2.07 | sem diferença detectada | t
+ Q31      | P1    |   1.012 |    0.885 |    1.158 |    0.19 | sem diferença detectada | t
+ Q31      | P2    |   0.857 |    0.706 |    1.039 |   -1.60 | sem diferença detectada | t
+ Q31      | P3    |   1.092 |    0.948 |    1.259 |    1.31 | sem diferença detectada | t
+ Q33      | P1    |   0.795 |    0.727 |    0.871 |   -4.84 | perda (exploratório)    | t
+ Q33      | P2    |   0.907 |    0.818 |    1.006 |   -1.89 | sem diferença detectada | t
+ Q33      | P3    |   1.006 |    0.962 |    1.052 |    0.28 | sem diferença detectada | t
+ Q35      | P1    |   0.878 |    0.731 |    1.055 |   -1.43 | sem diferença detectada | t
+ Q35      | P2    |   1.042 |    0.925 |    1.174 |    0.72 | sem diferença detectada | t
+ Q35      | P3    |   1.030 |    0.898 |    1.182 |    0.45 | sem diferença detectada | t
+ Q38      | P1    |   0.968 |    0.858 |    1.092 |   -0.56 | sem diferença detectada | t
+ Q38      | P2    |   1.004 |    0.902 |    1.117 |    0.07 | sem diferença detectada | t
+ Q38      | P3    |   1.358 |    1.257 |    1.467 |    7.47 | ganho (exploratório)    | t
+ Q39      | P1    |   0.974 |    0.770 |    1.232 |   -0.23 | sem diferença detectada | t
+ Q39      | P2    |   1.198 |    1.080 |    1.328 |    3.91 | ganho (exploratório)    | t
+ Q39      | P3    |   2.013 |    1.879 |    2.157 |   23.70 | ganho (exploratório)    | t
+ Q40      | P1    |  39.716 |   36.625 |   43.067 |  111.71 | ganho (exploratório)    | t
+ Q40      | P2    |  54.405 |   49.084 |   60.302 |  112.57 | ganho (exploratório)    | t
+ Q40      | P3    |  58.301 |   53.444 |   63.599 |  112.93 | ganho (exploratório)    | t
+ Q46      | P1    |   5.585 |    5.077 |    6.145 |   26.16 | ganho (exploratório)    | t
+ Q46      | P2    |   7.193 |    6.573 |    7.873 |   27.70 | ganho (exploratório)    | t
+ Q46      | P3    |   5.923 |    5.170 |    6.785 |   25.75 | ganho (exploratório)    | t
+ Q48      | P1    |   0.985 |    0.875 |    1.110 |   -0.26 | sem diferença detectada | t
+ Q48      | P2    |   0.977 |    0.870 |    1.097 |   -0.42 | sem diferença detectada | t
+ Q48      | P3    |   0.913 |    0.810 |    1.030 |   -1.61 | sem diferença detectada | t
+ Q49      | P1    |   0.766 |    0.657 |    0.892 |   -3.37 | perda (exploratório)    | t
+ Q49      | P2    |   0.841 |    0.713 |    0.991 |   -2.08 | sem diferença detectada | t
+ Q49      | P3    |   0.899 |    0.747 |    1.082 |   -1.16 | sem diferença detectada | t
+ Q50      | P1    |   1.063 |    0.934 |    1.210 |    0.98 | sem diferença detectada | t
+ Q50      | P2    |   0.940 |    0.809 |    1.093 |   -0.85 | sem diferença detectada | t
+ Q50      | P3    |   1.107 |    0.978 |    1.252 |    1.67 | sem diferença detectada | t
+
+       plano       | consultas | speedup_medio | dp_speedup | speedup_geometrico | speedup_mediano | minimo | maximo | beneficiadas | prejudicadas | ganho_exploratorio | perda_exploratoria | sem_diferenca_detectada 
+-------------------+-----------+---------------+------------+--------------------+-----------------+--------+--------+--------------+--------------+--------------------+--------------------+-------------------------
+ BASELINE_CONTROLE |        20 |         0.972 |      0.173 |              0.957 |           0.994 |  0.647 |  1.417 |            9 |           11 |                  3 |                  4 |                      13
+ G1                |        20 |         3.430 |      9.182 |              1.397 |           1.115 |  0.335 | 42.091 |           15 |            5 |                 10 |                  3 |                       7
+ G2                |        20 |         4.324 |     11.558 |              1.654 |           1.248 |  0.415 | 52.738 |           17 |            3 |                 12 |                  1 |                       7
+ G3                |        20 |         4.122 |     11.628 |              1.392 |           1.045 |  0.423 | 52.787 |           11 |            9 |                  6 |                  5 |                       9
+ P1                |        20 |         3.197 |      8.659 |              1.320 |           0.980 |  0.761 | 39.716 |            9 |           11 |                  7 |                  4 |                       9
+ P2                |        20 |         4.206 |     11.904 |              1.543 |           1.106 |  0.792 | 54.405 |           13 |            7 |                  9 |                  1 |                      10
+ P3                |        20 |         4.241 |     12.774 |              1.456 |           1.034 |  0.797 | 58.301 |           12 |            8 |                  6 |                  0 |                      14
+
+ consulta |   categoria   | melhor_cenario_observado | melhor_media_ms | speedup_do_melhor |                 evidencia_exploratoria                 | melhor_plano_indexado | speedup_melhor_plano_indexado 
+----------+---------------+--------------------------+-----------------+-------------------+--------------------------------------------------------+-----------------------+-------------------------------
+ Q03      | Intermediária | BASELINE                 |           4.762 |             1.000 | baseline mais rápido em média (nenhum plano o superou) | P2                    |                         0.908
+ Q05      | Intermediária | P2                       |           4.031 |             1.065 | ganho (exploratório)                                   | P2                    |                         1.065
+ Q06      | Intermediária | P2                       |           1.923 |             1.206 | ganho (exploratório)                                   | P2                    |                         1.206
+ Q09      | Intermediária | BASELINE                 |           5.182 |             1.000 | baseline mais rápido em média (nenhum plano o superou) | P3                    |                         0.952
+ Q11      | Intermediária | P1                       |           0.711 |             1.359 | ganho (exploratório)                                   | P1                    |                         1.359
+ Q17      | Intermediária | P1                       |           1.592 |             1.216 | ganho (exploratório)                                   | P1                    |                         1.216
+ Q21      | Intermediária | P2                       |           0.495 |             1.779 | ganho (exploratório)                                   | P2                    |                         1.779
+ Q23      | Intermediária | P3                       |           0.598 |             1.384 | ganho (exploratório)                                   | P3                    |                         1.384
+ Q25      | Intermediária | P3                       |           0.974 |             2.239 | ganho (exploratório)                                   | P3                    |                         2.239
+ Q27      | Intermediária | P2                       |           0.762 |             3.300 | ganho (exploratório)                                   | P2                    |                         3.300
+ Q31      | Avançada      | P3                       |           5.747 |             1.092 | sem diferença detectada                                | P3                    |                         1.092
+ Q33      | Avançada      | P3                       |           2.382 |             1.006 | sem diferença detectada                                | P3                    |                         1.006
+ Q35      | Avançada      | P2                       |           3.717 |             1.042 | sem diferença detectada                                | P2                    |                         1.042
+ Q38      | Avançada      | P3                       |           3.947 |             1.358 | ganho (exploratório)                                   | P3                    |                         1.358
+ Q39      | Avançada      | P3                       |           0.462 |             2.013 | ganho (exploratório)                                   | P3                    |                         2.013
+ Q40      | Avançada      | P3                       |          25.743 |            58.301 | ganho (exploratório)                                   | P3                    |                        58.301
+ Q46      | Avançada      | P2                       |          12.640 |             7.193 | ganho (exploratório)                                   | P2                    |                         7.193
+ Q48      | Avançada      | BASELINE                 |           9.942 |             1.000 | baseline mais rápido em média (nenhum plano o superou) | P1                    |                         0.985
+ Q49      | Avançada      | BASELINE                 |           5.899 |             1.000 | baseline mais rápido em média (nenhum plano o superou) | P3                    |                         0.899
+ Q50      | Avançada      | P3                       |           6.051 |             1.107 | sem diferença detectada                                | P3                    |                         1.107
+
+-- fim: 2026-12-05T02:23:54Z

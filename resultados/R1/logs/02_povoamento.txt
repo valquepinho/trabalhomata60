@@ -1,0 +1,50 @@
+-- arquivo: entrega/banco/02_povoamento.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:19:13Z
+BEGIN
+TRUNCATE TABLE
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+SELECT 5000
+SELECT 5000
+INSERT 0 5000
+SELECT 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+INSERT 0 5000
+SELECT 5000
+INSERT 0 5000
+INSERT 0 5000
+ sequencias_ajustadas 
+----------------------
+                   13
+
+COMMIT
+          tabela           | quantidade 
+---------------------------+------------
+ tabela_imp_se_inscreve    |       5000
+ tabela_imp_tem_interesse  |       5000
+ tbl_aborda                |       5000
+ tbl_artigo                |       5000
+ tbl_atribuicao_revisao    |       5000
+ tbl_comite                |       5000
+ tbl_edicao                |       5000
+ tbl_escreve               |       5000
+ tbl_evento                |       5000
+ tbl_instituicao           |       5000
+ tbl_pessoa                |       5000
+ tbl_revisao               |       5000
+ tbl_submissao             |       5000
+ tbl_topico                |       5000
+ tbl_trilha                |       5000
+ tbl_versao_submissao      |       5000
+ tbl_vinculo_institucional |       5000
+
+-- fim: 2026-12-05T02:19:16Z

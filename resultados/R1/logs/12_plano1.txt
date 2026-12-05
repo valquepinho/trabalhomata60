@@ -1,0 +1,58 @@
+-- arquivo: entrega/experimentos/02_plano1.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:20:07Z
+NOTICE:  P1 Q03 concluída
+NOTICE:  P1 Q05 concluída
+NOTICE:  P1 Q06 concluída
+NOTICE:  P1 Q09 concluída
+NOTICE:  P1 Q11 concluída
+NOTICE:  P1 Q17 concluída
+NOTICE:  P1 Q21 concluída
+NOTICE:  P1 Q23 concluída
+NOTICE:  P1 Q25 concluída
+NOTICE:  P1 Q27 concluída
+NOTICE:  P1 Q31 concluída
+NOTICE:  P1 Q33 concluída
+NOTICE:  P1 Q35 concluída
+NOTICE:  P1 Q38 concluída
+NOTICE:  P1 Q39 concluída
+NOTICE:  P1 Q40 concluída
+NOTICE:  P1 Q46 concluída
+NOTICE:  P1 Q48 concluída
+NOTICE:  P1 Q49 concluída
+NOTICE:  P1 Q50 concluída
+ indices_experimentais_antes 
+-----------------------------
+                           0
+
+CALL
+ cenario | medicoes_validas | consultas 
+---------+------------------+-----------
+ P1      |              400 |        20
+
+ indices_experimentais_depois 
+------------------------------
+                            0
+
+ consulta | n  | media_ms | dp_ms | mediana_ms | linhas 
+----------+----+----------+-------+------------+--------
+ Q03      | 20 |    4.818 | 1.012 |      4.399 |    250
+ Q05      | 20 |    4.232 | 0.422 |      4.010 |   2267
+ Q06      | 20 |    1.778 | 0.127 |      1.743 |    136
+ Q09      | 20 |    5.777 | 1.459 |      5.335 |    157
+ Q11      | 20 |    0.698 | 0.048 |      0.687 |    250
+ Q17      | 20 |    1.742 | 0.413 |      1.537 |     97
+ Q21      | 20 |    0.600 | 0.045 |      0.590 |     97
+ Q23      | 20 |    0.661 | 0.111 |      0.613 |    250
+ Q25      | 20 |    1.611 | 0.400 |      1.599 |    500
+ Q27      | 20 |    2.421 | 0.665 |      2.159 |     97
+ Q31      | 20 |    5.853 | 0.784 |      5.523 |   1817
+ Q33      | 20 |    2.597 | 0.497 |      2.378 |    835
+ Q35      | 20 |    3.571 | 0.741 |      3.242 |   1032
+ Q38      | 20 |    5.304 | 0.990 |      4.935 |    333
+ Q39      | 20 |    0.830 | 0.102 |      0.794 |    143
+ Q40      | 20 |   33.608 | 3.083 |     32.449 |   5000
+ Q46      | 20 |   13.182 | 0.492 |     13.176 |   1558
+ Q48      | 20 |   10.975 | 1.804 |     10.183 |    982
+ Q49      | 20 |    6.076 | 1.464 |      5.398 |    185
+ Q50      | 20 |    6.040 | 0.330 |      6.036 |     60
+
+-- fim: 2026-12-05T02:20:13Z

@@ -1,0 +1,24 @@
+-- arquivo: entrega/consultas/testes_semanticos.sql | modo: requisição única (pgAdmin) | início: 2026-12-05T02:21:45Z
+NOTICE:  schema "pg_temp" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+CREATE FUNCTION
+INSERT 0 13
+UPDATE 13
+ teste | consulta |                                       cenario                                       | versao_anterior | versao_atual | relacao_esperada | ok 
+-------+----------+-------------------------------------------------------------------------------------+-----------------+--------------+------------------+----
+ S00   | Q09      | dados reais (sem alteração)                                                         |             194 |          194 | =                | t
+ S01   | Q09      | vínculo do revisor (pessoa 98) começa 10 dias APÓS a atribuição 1                   |             194 |          193 | >                | t
+ S02   | Q09      | vínculo do revisor (pessoa 98) termina 5 dias APÓS a atribuição 1 (vigente na data) |             193 |          194 | <                | t
+ S03   | Q30      | dados reais (sem alteração)                                                         |            3690 |         3690 | =                | t
+ S04   | Q34      | dados reais (sem alteração)                                                         |             835 |          835 | =                | t
+ S05   | Q34      | submissão 5 (em déficit) fica sem tópico cadastrado                                 |               0 |            1 | <                | t
+ S06   | Q40      | dados reais (sem alteração)                                                         |            5000 |         5000 | =                | t
+ S07   | Q40      | todos os interessados no tópico 539 passam a INATIVO no comitê da trilha            |               6 |            0 | >                | t
+ S08   | Q41      | mesmo cenário de S07 (tópico 539 sem interessado ativo)                             |               0 |            1 | <                | t
+ S09   | Q48      | dados reais (atribuições recusadas/removidas deixam de contar)                      |            1067 |          982 | >=               | t
+ S10   | Q48      | a única atribuição qualificante da submissão 195 passa a RECUSADA                   |               1 |            0 | >                | t
+ S11   | Q50      | dados reais (sem alteração)                                                         |              60 |           60 | =                | t
+ S12   | Q50      | parecer da submissão 2001 passa a SUBMETIDA sem nota (permitido pelo esquema)       |               1 |            0 | >                | t
+
+-- fim: 2026-12-05T02:21:48Z
